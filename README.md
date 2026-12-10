@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # PennyWise – Income & Expense Tracker
 
 A responsive browser-based income and expense tracker built using HTML5, CSS3 and vanilla JavaScript.
@@ -49,3 +50,6 @@ AI assistance was used to help plan the interface, generate an initial code stru
 12. Add search and type filter
 13. Add dark/light theme
 14. Update README and test on devices
+=======
+# Milestone_project_1
+>>>>>>> 07b3739790f9227dc35d4552493496538d9afff7
